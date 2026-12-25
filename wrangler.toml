@@ -1,0 +1,18 @@
+name = "youx"
+main = "_workers.js"
+compatibility_date = "2025-12-16"
+keep_vars = true
+
+[[kv_namespaces]]
+binding = "IP_STORAGE"
+id = "ed3374bf944d44a1ba5e9aef536f578b"
+
+[triggers]
+crons = ["0 */1 * * *"]
+
+[observability]
+enabled = true
+
+[observability.logs]
+enabled = true
+invocation_logs = true
